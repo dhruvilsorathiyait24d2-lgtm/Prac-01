@@ -1,3 +1,10 @@
-// TODO: Generate a random number between 1 and 100
-// TODO: Track turns (max 10), display guess history, show High/Low hints,
-//       handle win/game-over, and create a Play Again / Reset button.
+let secretNumber = Math.floor(Math.random() * 100) + 1;
+let turnsLeft = 10;
+let guesses = [];
+
+const guessInput = document.getElementById("guessInput");
+const submitBtn = document.getElementById("submitBtn");
+const resetBtn = document.getElementById("resetBtn");
+const feedback = document.getElementById("feedback");
+const turnsDisplay = document.getElementById("turns");
+const prevGuessesDisplay = document.getElementById("prevGuesses");
